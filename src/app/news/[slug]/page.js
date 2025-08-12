@@ -1,8 +1,14 @@
+import { notFound } from "next/navigation";
 import { DUMMY_NEWS } from "../../../../dummy_data";
 
 export default function NewsIdPage({ params }) {
   const newsSlug = params.slug;
   const newsItem = DUMMY_NEWS.find((newsItem) => newsItem.slug === newsSlug);
+
+  if (!newsItem) {
+    return notFound();
+  }
+
   return (
     <>
       <article>

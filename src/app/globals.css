@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 
 :root {
   --background-color: #121212;
@@ -19,7 +19,7 @@ body {
   overflow-x: hidden;
   background-color: var(--background-color);
   color: var(--text-color);
-  font-family: 'Poppins', sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 a {
@@ -27,7 +27,12 @@ a {
   text-decoration: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-weight: 600;
   letter-spacing: -0.025em;
   margin-bottom: 1rem;
@@ -35,4 +40,26 @@ h1, h2, h3, h4, h5, h6 {
 
 main {
   padding: 2rem;
+}
+
+.error {
+  text-align: center;
+  padding: 1rem;
+}
+
+.error h1 {
+  margin: 7rem;
+}
+
+.error .error_link {
+  padding: 1rem;
+  background-color: white;
+  color: black;
+  border-radius: 5px;
+}
+
+.error .error_link:hover {
+  color: gray;
+  background-color: slateblue;
+  transition: 0.2s ease-in-out;
 }
