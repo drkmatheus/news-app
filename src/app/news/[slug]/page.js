@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { DUMMY_NEWS } from "../../../../dummy_data";
+import { DUMMY_NEWS } from "../../../dummy_data";
 
 export default function NewsIdPage({ params }) {
   const newsSlug = params.slug;
