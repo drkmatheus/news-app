@@ -1,4 +1,4 @@
-import { DUMMY_NEWS } from "../../dummy_data";
+import { DUMMY_NEWS } from "../../../dummy_data";
 import { NewsList } from "@/components/NewsList/NewsList";
 
 export default function NewsPage() {
