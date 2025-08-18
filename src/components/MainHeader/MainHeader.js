@@ -1,5 +1,6 @@
 import Link from "next/link";
 import styles from "./styles.module.css";
+import { NavLink } from "../NavLink/NavLink";
 
 export function MainHeader() {
   return (
@@ -12,9 +13,10 @@ export function MainHeader() {
 
       <ul className={styles.ul}>
         <li>
-          <Link className={styles.a} href={"/news"}>
-            News
-          </Link>
+          <NavLink href={"/news"}>News</NavLink>
+        </li>
+        <li>
+          <NavLink href={"/archive"}>Archive</NavLink>
         </li>
       </ul>
     </header>
